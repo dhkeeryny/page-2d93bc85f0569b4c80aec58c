@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://a.oevdikd.cn/sitemap.xml
